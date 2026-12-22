@@ -1,5 +1,7 @@
 # Harsh Kumar Singh
 
+[![Profile views](https://komarev.com/ghpvc/?username=itsharsh&color=brightgreen)](https://github.com/antonkomarev/github-profile-views-counter)
+
 **Senior software engineer: identity and access, backend platforms, full-stack products.** Eight years in, from robots to login systems. Based in India.
 
 <picture>
@@ -30,6 +32,14 @@ Robotics and IoT: a [self-balancing robot](https://github.com/itsharsh/SelfBalan
 ### Tools I reach for
 
 TypeScript, Node.js, React, React Native, Java/Spring Boot, Python · PostgreSQL, MongoDB, Redis, Kafka · Auth0, AWS, Docker
+
+### Stats
+
+[<img src="https://github-readme-stats.vercel.app/api?username=itsharsh&count_private=true&hide=stars,prs&show_icons=true&theme=radical" width="500" alt="GitHub stats for itsharsh">](https://github.com/anuraghazra/github-readme-stats)
+
+WakaTime, since 18 July 2020:
+
+<img src="https://wakatime.com/share/@itsharsh/7806fbe3-f549-421e-a4b7-f145cf4a935e.svg" width="49%" alt="Languages over all time, from WakaTime"><img src="https://wakatime.com/share/@itsharsh/42789132-8dba-4599-828b-4d6568e5fd01.svg" width="49%" alt="Coding activity over the last 30 days, from WakaTime">
 
 ### Talk to me
 
