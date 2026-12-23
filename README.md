@@ -20,7 +20,7 @@
 
 Products for Indian families that I design and build. Both open in the browser:
 
-- **[Kulnama](https://kulnama.itsharsh.com)**: a family directory that works out how each relative is related to you (Chacha, Bua, Mama, Mausi). One Expo codebase for web and phone, around a single tested relation engine.
+- **[Kulnama](https://kulnama.itsharsh.com)**: a family tree that works out how each relative is related to you (Chacha, Bua, Mama, Mausi). One Expo codebase for web and phone, around a single tested relation engine.
 - **[Mangal Aayojan](https://mangal-aayojan.itsharsh.com)**: a wedding planner with guests and budget for every function. React and TypeScript, with the guest and count logic in a tested core.
 
 The app code isn't public; I'm happy to walk you through it. More on [itsharsh.com](https://itsharsh.com/projects).
@@ -43,4 +43,4 @@ WakaTime, since 18 July 2020:
 
 ### Talk to me
 
-[Email](mailto:hkumarsingh142@gmail.com) · [LinkedIn](https://www.linkedin.com/in/its-harsh)
+[Email](mailto:hi@itsharsh.com) · [LinkedIn](https://www.linkedin.com/in/its-harsh)
