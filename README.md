@@ -18,9 +18,9 @@
 
 ### On my own
 
-Products for Indian families that I design and build. Both open in the browser:
+Products for Indian families that I design and build. Both are live on the web; you sign in to use them:
 
-- **[Kulnama](https://kulnama.itsharsh.com)**: a family tree that works out how each relative is related to you (Chacha, Bua, Mama, Mausi). One Expo codebase for web and phone, around a single tested relation engine.
+- **[Kulnama](https://kulnama.itsharsh.com)**: a family tree that works out how each relative is related to you (Chacha, Bua, Mama, Mausi). Live on the web, from one Expo codebase meant for phones too, around a single tested relation engine.
 - **[Mangal Aayojan](https://mangal-aayojan.itsharsh.com)**: a wedding planner with guests and budget for every function. React and TypeScript, with the guest and count logic in a tested core.
 
 The app code isn't public; I'm happy to walk you through it. More on [itsharsh.com](https://itsharsh.com/projects).
