@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 124" width="600" height="124" role="img" aria-labelledby="t">
+  <title id="t">An app signs in with the identity provider, gets a token that carries roles, and calls the API with it.</title>
+  <style>
+    text { font: 600 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; text-anchor: middle }
+    .label { font-weight: 400; fill: #59636e }
+    .box { fill: #f6f8fa; stroke: #818b98; stroke-width: 1.5 }
+    .wire { fill: none; stroke: #818b98; stroke-width: 1.5 }
+    .dot { fill: #0969da; opacity: 0 }
+    .ok { stroke: #1a7f37; stroke-width: 2.5 }
+    /* Plays once (under 5s) and rests on the finished state. */
+    @media (prefers-reduced-motion: no-preference) {
+      .dot { animation: 1.1s ease-in-out both }
+      .ask { animation-name: ask; animation-delay: .5s }
+      .token { animation-name: token; animation-delay: 1.8s }
+      .call { animation-name: token; animation-delay: 3.1s }
+      .ok { animation: ok .4s 4.1s ease-out both }
+    }
+    @keyframes ask { 0%, 100% { opacity: 0 } 15%, 85% { opacity: 1 } to { transform: translateX(-102px) } }
+    @keyframes token { 0%, 100% { opacity: 0 } 15%, 85% { opacity: 1 } to { transform: translateX(102px) } }
+    @keyframes ok { from { stroke: #818b98; stroke-width: 1.5 } }
+  </style>
+  <rect class="box" x="2" y="30" width="120" height="64" rx="8"/>
+  <rect class="box" x="240" y="30" width="120" height="64" rx="8"/>
+  <rect class="box ok" x="478" y="30" width="120" height="64" rx="8"/>
+  <text x="62" y="70">Identity</text>
+  <text x="300" y="70">App</text>
+  <text x="538" y="70">API</text>
+  <path class="wire" d="M236 48H128m7-5-7 5 7 5"/>
+  <path class="wire" d="M126 76H234m-7-5 7 5-7 5"/>
+  <path class="wire" d="M364 62H472m-7-5 7 5-7 5"/>
+  <text class="label" x="181" y="34">sign in</text>
+  <text class="label" x="181" y="106">token</text>
+  <text class="label" x="419" y="48">token</text>
+  <text class="label" x="419" y="92">+ roles</text>
+  <circle class="dot ask" cx="233" cy="48" r="6"/>
+  <circle class="dot token" cx="129" cy="76" r="6"/>
+  <circle class="dot call" cx="367" cy="62" r="6"/>
+</svg>
